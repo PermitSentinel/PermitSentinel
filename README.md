@@ -59,7 +59,7 @@ Interested in contributing to:
 - Vulnerability Research
 - Foundry-Based Security Testing
 
-**Contact:** [Professional email to be added]
+**Contact:** PermitSentinel@protonmail.com
 
 ---
 
